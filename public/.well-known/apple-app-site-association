@@ -1,0 +1,18 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8KNZZ93Z6F.com.duxelina.app"],
+        "components": [
+          {
+            "/": "/auth/*",
+            "comment": "Supabase auth callbacks (confirm, reset, magic link, OAuth)"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["8KNZZ93Z6F.com.duxelina.app"]
+  }
+}

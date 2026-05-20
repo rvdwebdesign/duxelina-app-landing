@@ -1,0 +1,10 @@
+:80 {
+    root * /srv
+    encode zstd gzip
+
+    @aasa path /.well-known/apple-app-site-association
+    header @aasa Content-Type application/json
+    header @aasa Cache-Control "public, max-age=3600"
+
+    file_server
+}
